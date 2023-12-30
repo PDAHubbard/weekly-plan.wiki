@@ -1,4 +1,4 @@
-NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+`NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
 sda      8:0    0   1,8T  0 disk 
 ├─sda1   8:1    0    16M  0 part 
 └─sda2   8:2    0   1,8T  0 part /media/gamedisk
@@ -20,4 +20,4 @@ sde      8:64   0 953,9G  0 disk
 └─sde3   8:67   0   537M  0 part 
 sdf      8:80   0  10,9T  0 disk 
 └─sdf1   8:81   0  10,9T  0 part /media/duke/RAID1
-sr0     11:0    1  1024M  0 rom 
+sr0     11:0    1  1024M  0 rom `

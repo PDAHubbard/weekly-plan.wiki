@@ -1,5 +1,7 @@
 `NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+
 sda      8:0    0   1,8T  0 disk 
+
 ├─sda1   8:1    0    16M  0 part 
 └─sda2   8:2    0   1,8T  0 part /media/gamedisk
 sdb      8:16   0 465,8G  0 disk 
